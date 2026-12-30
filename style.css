@@ -1,0 +1,35 @@
+@page{size:A4;margin:11mm 14mm 10mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:10.3pt/1.36 "Source Sans 3",sans-serif;color:#22282f}
+a{color:#23558c;text-decoration:none}
+header{border-bottom:2.2pt solid #23558c;padding-bottom:7pt;margin-bottom:8pt}
+h1{font-size:28pt;line-height:1.05;font-weight:700;color:#23558c;letter-spacing:-.3pt}
+.role{font-size:12.5pt;font-weight:600;color:#4b5663;margin:2pt 0 4pt}
+.contact span{white-space:nowrap}.contact span:not(:last-child):after{content:"|";color:#a9b4c0;margin:0 6pt}
+h2{font-size:12.5pt;font-weight:700;color:#23558c;border-bottom:.7pt solid #c3cfdc;margin:10pt 0 4.5pt;padding-bottom:1pt;break-after:avoid}
+.e{margin-bottom:6pt;break-inside:avoid}
+.h{display:flex;justify-content:space-between;gap:12pt;break-after:avoid}
+.h b{font-size:11pt;font-weight:700}.h .d{white-space:nowrap;color:#4b5663;font-weight:600}
+.o{color:#4b5663}
+ul{padding-left:12pt;margin-top:1.5pt}li{margin-bottom:1.4pt}li::marker{color:#23558c}
+.s{display:grid;grid-template-columns:92pt 1fr;gap:2.6pt 8pt}.s b{color:#23558c;font-weight:600}
+p.i{margin-bottom:3.5pt;break-inside:avoid}
+.btn{display:none}
+/* Website view only: the printed version keeps the CV layout above */
+@media screen{
+html{background:#eef2f6}
+body{font-size:17px;line-height:1.5;max-width:900px;margin:32px auto;padding:44px 52px;background:#fff;border-radius:8px;box-shadow:0 2px 14px rgba(35,85,140,.12)}
+.contact{display:flex;flex-wrap:wrap;font-size:15.5px}
+h1{font-size:42px}.role{font-size:20px}h2{font-size:21px;margin:28px 0 10px}.h b{font-size:18px}
+.e{margin-bottom:16px}li{margin-bottom:4px}ul{padding-left:20px}p.i{margin-bottom:10px}
+.s{grid-template-columns:150px 1fr;gap:8px 14px}
+a:hover,a:focus-visible{text-decoration:underline}
+.btn{display:inline-block;margin-top:14px;padding:8px 18px;background:#23558c;color:#fff;border-radius:6px;font-weight:600}
+}
+@media screen and (max-width:640px){
+body{margin:0;padding:26px 20px;border-radius:0;box-shadow:none}
+.contact{display:block;font-size:17px}
+h1{font-size:34px}.h{display:block}.h .d{display:block}
+.contact span{display:block}.contact span:not(:last-child):after{content:none}
+.s{grid-template-columns:1fr;gap:0}.s span{margin-bottom:10px}
+}
